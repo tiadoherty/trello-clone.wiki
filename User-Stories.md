@@ -58,7 +58,7 @@
 * As a logged in user, I want to be able to view a specific project and its associated task cards.
   * When I'm on the `/boards/:id` page:
     * I can view the content of the project board, as well as the associated cards and lists.
-      * So that I can read and interact with the tasks outlined by the cards and lists of the project, and add my own thoughts to the card's comments.
+      * So that I can read and interact with the cards and lists affiliated with the project.
 
 ### Updating Boards
 
