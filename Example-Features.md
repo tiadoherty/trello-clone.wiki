@@ -41,5 +41,5 @@ NotTrello, a project management app, is a website for users to track tasks and m
 * Users can click and drag lists to change their orientation within a board
 * Users can click and drag cards to move them around within a list, or move them to another list 
 
-## Bonus Feature 8: Rich text editor
-* Users can interact with a rich text editor when creating the description for a card
+## Bonus Feature 8: AWS Implementation
+* Users can upload a custom background image or choose from a selection of existing background images for their board.
