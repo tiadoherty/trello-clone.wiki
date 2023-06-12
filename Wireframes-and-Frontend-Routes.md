@@ -1,0 +1,4 @@
+### Splash/Home Page
+`GET /`
+
+### 
