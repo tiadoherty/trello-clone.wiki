@@ -51,25 +51,55 @@
 ### Viewing Boards
 
 * As a logged in user, I want to be able to view the boards I own or am a collaborator on.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+  * When I'm on the `/boards/current` page:
+    * I can see a list of projects that I am a part of.
+      * So that I can easily navigate between various projects that I am working on.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in user, I want to be able to view a specific project and its associated task cards.
+  * When I'm on the `/boards/:id` page:
+    * I can view the content of the project board, as well as the associated cards and lists.
+      * So that I can read and interact with the tasks outlined by the cards and lists of the project, and add my own thoughts to the card's comments.
 
-### Updating FauxTweets
+### Updating Boards
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I want to be able to edit boards that I own by clicking an Edit button associated with the board in my list of existing project boards.
+  * When I'm on the `/boards/current` page:
+    * I can click "Edit" to make permanent changes to boards I have created.
+      * So that I can fix any errors I make in my boards.
 
-### Deleting FauxTweets
+### Deleting Boards
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to delete boards by clicking a Delete button associated with the board in my list of existing project boards.
+  * When I'm on the `/boards/current` page:
+    * I can click "Delete" to permanently delete a board I have posted, which will also remove all of the associated lists and cards.
+      * So that when I am finished with a project, its board can be removed from my list of current project boards.
+
+## Task Cards
+
+### Create a Card
+
+* As a logged in user, I want to be able to post new cards to boards that I am a collaborating on.
+  * When I'm on the `/boards/:id` page:
+    * I can create a new card with a title, description, and due date in a form that appears in a modal.
+      * So that I can participate in detailing out project management tasks with coworkers.
+
+### Viewing Cards
+
+* As a logged in user, I want to be able to view the task cards related to projects that I am collaborating on.
+  * When I'm on the `/boards/:id` page:
+    * I can click on a card to see its description, due date, and associated comments appear in a modal.
+      * So that I can easily see what tasks are related to my project and what my coworkers have said about it.
+
+### Updating Cards
+
+* As a logged in user, I want to be able to edit task cards for projects I am a part of by clicking an Edit button associated with the card.
+  * When I'm on the `/boards/:id` page:
+    * I can click "Edit" in the top right corner of the card to make permanent changes to that card.
+      * So that I can update cards with any errors or with new details.
+
+### Deleting Cards
+
+* As a logged in user, I want to be able to delete cards by clicking a Delete button associated with the card.
+  * When I'm on the `/boards/:id` page:
+    * I can click "Delete" to permanently delete a card that is in a project I own or am collaborating on and remove its associated comments.
+      * So that if a task is no longer needed for the project, it can be easily removed.
