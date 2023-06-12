@@ -25,10 +25,10 @@
 
 
 ### Boards
-`GET /api/boards/current`
+`GET /api/boards`
 * Returns the information for the boards of the current user
 
-`POST /api/boards/current`
+`POST /api/boards`
 * Creates a new board for the current user
 
 `GET /api/boards/:id`
