@@ -1,1 +1,1 @@
-Welcome to the trello-clone wiki!
+Welcome to the NotTrello wiki!
