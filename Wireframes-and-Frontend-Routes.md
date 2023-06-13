@@ -16,13 +16,13 @@
 <img width="583" alt="Screenshot 2023-06-13 at 1 02 22 PM" src="https://github.com/tiadoherty/trello-clone/assets/122951341/28669468-3915-4eb5-9d55-d82312672bc2">
 
 ## Upon Login - Current Boards Page
-<img width="608" alt="Screenshot 2023-06-13 at 1 02 41 PM" src="https://github.com/tiadoherty/trello-clone/assets/122951341/b5662a28-86d6-47c9-bdef-47b13e07df5c">
+<img width="601" alt="Screenshot 2023-06-13 at 1 12 36 PM" src="https://github.com/tiadoherty/trello-clone/assets/122951341/1c4ef335-41ea-4a90-b844-bfd6d1f218bd">
 
 ## Add Collaborators to Board Page
 <img width="586" alt="Screenshot 2023-06-13 at 1 02 55 PM" src="https://github.com/tiadoherty/trello-clone/assets/122951341/587d551a-8a7b-47ec-ac92-84be17fc5473">
 
-## Create New Board Modal 
-<img width="601" alt="Screenshot 2023-06-13 at 1 03 15 PM" src="https://github.com/tiadoherty/trello-clone/assets/122951341/c6da6f89-f8cb-42e6-a115-c1b1a47f7b23">
+## Create/Edit New Board Modal 
+<img width="578" alt="Screenshot 2023-06-13 at 1 12 02 PM" src="https://github.com/tiadoherty/trello-clone/assets/122951341/f4108ad9-99b2-430b-a878-4f98aa974720">
 
 ## View Single Board Page
 <img width="610" alt="Screenshot 2023-06-13 at 1 03 33 PM" src="https://github.com/tiadoherty/trello-clone/assets/122951341/b8942c9c-0a1f-4be6-8622-aa26711c9662">
@@ -50,3 +50,9 @@
 
 ### Make a Card
 `POST /new-card`
+
+### Edit a Card
+`PUT /cards/:id`
+
+### Delete a Card
+`DELETE /cards/:id`
