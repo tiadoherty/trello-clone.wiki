@@ -15,17 +15,16 @@ NotTrello, a project management app, is a website for users to track tasks and m
 * Logged in users who own a project board can specify other users who can collaborate on that board. 
 * Demo user will have a pre-made project board to interact with, because logged out users will not be able to make a board. 
 
-## Feature 2: Task Cards with Due Dates
+## Feature 2: Lists
+* Logged in users can make lists to organize their project cards (ex: Current, Finished, etc.)
+* Lists will be visible as titled columns within a project board.
+* Logged in users can edit the title of existing lists or delete a list that they have created, which will also destroy the list's cards.
+
+# Future Features
+## Feature 3: Task Cards with Due Dates
 * Logged in users who are listed collaborators of a project can add cards to a board with a title, description, and due date.
 * Logged in users who are listed collaborators of a project can update a card's details.
 * Logged in users who are listed collaborators of a project can delete cards from their board. 
-
-# Future Features
-
-## Feature 3: Lists
-* Logged in users can make lists to organize their project cards (ex: Current, Finished, etc.)
-* Lists will be visible as titled columns within a project board.
-* Logged in users can edit the title of existing lists or delete a list that they have created, which will also destroy the list's cards. 
 
 ## Feature 4: Comments
 * Logged in users will be able to comment on task cards, if they are a collaborator on the project board. 
