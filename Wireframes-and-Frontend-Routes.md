@@ -18,9 +18,6 @@
 ## Upon Login - Current Boards Page
 <img width="601" alt="Screenshot 2023-06-13 at 1 12 36 PM" src="https://github.com/tiadoherty/trello-clone/assets/122951341/1c4ef335-41ea-4a90-b844-bfd6d1f218bd">
 
-## Add Collaborators to Board Page
-<img width="586" alt="Screenshot 2023-06-13 at 1 02 55 PM" src="https://github.com/tiadoherty/trello-clone/assets/122951341/587d551a-8a7b-47ec-ac92-84be17fc5473">
-
 ## Create/Edit New Board Modal 
 <img width="578" alt="Screenshot 2023-06-13 at 1 12 02 PM" src="https://github.com/tiadoherty/trello-clone/assets/122951341/f4108ad9-99b2-430b-a878-4f98aa974720">
 
