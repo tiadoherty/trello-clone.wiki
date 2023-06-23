@@ -46,13 +46,13 @@
   * When I'm on the `/new-board` page:
     * I can create a new board with a descriptive title and colorful background.
     * I can add existing users to collaborate on the new board.
-      * So that I can share project management tasks with coworkers.
+      * So that I can create project management tasks.
 
 ### Viewing Boards
 
-* As a logged in user, I want to be able to view the boards I own or am a collaborator on.
+* As a logged in user, I want to be able to view the boards I own.
   * When I'm on the `/boards/current` page:
-    * I can see a list of projects that I am a part of.
+    * I can see a list of projects that I have created.
       * So that I can easily navigate between various projects that I am working on.
 
 * As a logged in user, I want to be able to view a specific project and its associated task cards.
@@ -78,14 +78,14 @@
 
 ### Create a Card
 
-* As a logged in user, I want to be able to post new cards to boards that I am a collaborating on.
+* As a logged in user, I want to be able to post new cards to boards that I am working in.
   * When I'm on the `/card/:id` page:
     * I can create a new card with a title, description, and due date in a form that appears in a modal.
-      * So that I can participate in detailing out project management tasks with coworkers.
+      * So that I can participate in detailing out project management tasks for my projects.
 
 ### Viewing Cards
 
-* As a logged in user, I want to be able to view the task cards related to projects that I am collaborating on.
+* As a logged in user, I want to be able to view the task cards related to projects that I am working in.
   * When I'm on the `/boards/:id` page:
     * I can see all of the project's cards, which only include the cover image and title. The cards can be clicked to see more detail at the `/cards/:id` page.
 
